@@ -61,6 +61,10 @@ kombinatorischen Regeln erlauben. Insbesondere sollten Sie dafür
 sorgen, dass die Substitutions-Regel (>S) nicht verwendet
 wird. (Sie hat außer dem Namen nichts mit Substitution in TAG zu tun.)
 
+Ihre Grammatiken werden Featurestrukturen verwenden, um die
+Kongruenz von Kasus und Genus sicherzustellen. Featurestrukturen sind in OpenCCG etwas eigenartig implementiert. Die [beste Erklärung](https://docs.google.com/document/d/1lPuK_Urt_aySHi91HpwS1Ks2ULEHlN_XIgLj9qfkqlE/edit), die ich kenne, stammt von
+früheren Tutor:innen dieser Vorlesung.
+
 Beachten Sie für die zweite Teilaufgabe (Subjektrelativsätze): OpenCCG verlangt, dass verschiedene
 `word`-Deklarationen verschiedene Wort-Grundformen
 deklarieren. Sie müssen deshalb den `word`-Eintrag für das
