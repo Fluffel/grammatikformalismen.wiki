@@ -7,12 +7,16 @@ Bitte beachten Sie die [allgemeinen Hinweise zu Grammatikentwicklungs-Aufgaben](
 ### Installation von Alto (20 Punkte)
 
 Installieren Sie auf Ihrem Computer Java und laden Sie den [Alto-Parser](https://github.com/coli-saar/alto/releases/tag/2.3.6?authuser=0) herunter (Datei `alto-<version>-all.jar` 
-in der aktuellsten Version). Lesen Sie die Dokumentation.
+in der aktuellsten Version). Lesen Sie die [Dokumentation](https://github.com/coli-saar/alto/wiki/Parsing-TAG-with-feature-structures-(tulipac)).
 
 Parsen Sie mit der Grammatik [english.tag](https://github.com/coli-saar/alto/blob/master/examples/english.tag)
  aus der Doku die Sätze
-"John likes every book" und "whom does Mary like". Geben Sie als
+"john likes every book" und "whom does mary like". Geben Sie als
 Lösung dieser Aufgabe Screenshots der beiden Ableitungsbäume ab.
+
+Hinweis: Alto unterscheidet beim Parsing Groß- und Kleinschreibung im Eingabesatz.
+Die Grammatik english.tag hat einen Lexikoneintrag für "john", aber nicht für "John"; deshalb kann man
+z.B. den Satz "John likes every book" nicht parsen.
 
 
 ### Deutsch (50 Punkte)
