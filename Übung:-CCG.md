@@ -8,7 +8,7 @@ Bitte beachten Sie die [allgemeinen Hinweise zu Grammatikentwicklungs-Aufgaben](
 
 
 Installieren Sie den [OpenCCG-Parser](https://github.com/OpenCCG/openccg). 
-Eine detaillierte Anleitung finden Sie am Ende dieser Wiki-Seite.
+Eine detaillierte Anleitung finden Sie [am Ende dieser Wiki-Seite](#hinweise-zur-installation-von-openccg).
 
 Parsen Sie
 mit der mitgelieferten englischen Grammatik (im Verzeichnis
