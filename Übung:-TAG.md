@@ -58,9 +58,9 @@ Vorhersagen korrekt machen (die Sternchen bedeuten "dieser Satz ist ungrammatisc
 mer em hans es huus hälfed aastriiche  
 mer d chind es huus lönd aastriiche  
 mer d chind em hans es huus lönd hälfe aastriiche  
-* mer es huus em hans hälfed aastriiche  
-* mer d chind es huus hälfed aastriiche  
-* mer d chind es huus lönd hälfe aastriiche
+\* mer es huus em hans hälfed aastriiche  
+\* mer d chind es huus hälfed aastriiche  
+\* mer d chind es huus lönd hälfe aastriiche
 
 Achten Sie darauf, dass die Ableitungsbäume den einzelnen Verben die
 korrekten Objekte zuweisen. Das Subjekt "mer" können Sie irgendwo
