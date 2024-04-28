@@ -22,18 +22,18 @@ z.B. den Satz "John likes every book" nicht parsen.
 ### Deutsch (50 Punkte)
 
 1. Schreiben Sie eine TAG-Grammatik für deutsche Verbzweitsätze mit
-  Nominalphrasen, die aus Substantiven, Artikeln und Adjektiven
-  aufgebaut sind. Ihre Grammatik soll intransitive, transitive und
-  ditransitive Verben enthalten und sicherstellen, dass zwischen Verb,
-  Substantiv und Adjektiven passende Kongruenz herrscht. Sie können
-  sich auf Sätze in kanonischer Worstellung im Präsens mit (zunächst) definiten Nominalphrasen im
-  Singular beschränken. 
+   Nominalphrasen, die aus Substantiven, Artikeln und Adjektiven
+   aufgebaut sind. Ihre Grammatik soll intransitive, transitive und
+   ditransitive Verben enthalten und sicherstellen, dass zwischen Verb,
+   Substantiv und Adjektiven passende Kongruenz herrscht. Sie können
+   sich auf Sätze in kanonischer Worstellung im Präsens mit (zunächst) definiten Nominalphrasen im
+   Singular beschränken. 
   
-  Einige Beispielsätze:
+   Einige Beispielsätze:
   
-  - der Mann schläft
-  - das blonde Mädchen isst das Käsebrot
-  - die Frau gibt dem Mann das interessante Buch
+   - der Mann schläft
+   - das blonde Mädchen isst das Käsebrot
+   - die Frau gibt dem Mann das interessante Buch
 
 2.   Erweitern Sie Ihre Grammatik um indefinite Nominalphrasen
   ("ein interessantes Buch"). Alle Adjektive und Substantive
