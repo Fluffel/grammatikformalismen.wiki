@@ -59,7 +59,7 @@ kombinatorischen Regeln erlauben. Insbesondere sollten Sie dafür
 sorgen, dass die Substitutions-Regel (>S) nicht verwendet
 wird. (Sie hat außer dem Namen nichts mit Substitution in TAG zu tun.)
 
-Beachten Sie für die zweite Teilaufgabe: OpenCCG verlangt, dass verschiedene
+Beachten Sie für die zweite Teilaufgabe (Subjektrelativsätze): OpenCCG verlangt, dass verschiedene
 `word`-Deklarationen verschiedene Wort-Grundformen
 deklarieren. Sie müssen deshalb den `word`-Eintrag für das
 Relativpronomen anders schreiben als für den gleichlautenden Artikel,
