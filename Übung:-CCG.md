@@ -72,7 +72,7 @@ also z.B. `word der: SubRel { ... }` und
 
 In dieser Aufgabe schreiben Sie eine OpenCCG-Grammatik für eine
 nicht-kontextfreie Sprache. Versuchen Sie dafür zunächst, eine
-Grammatik für die Sprache $\mathrm{COUNT}(3) = \{ a^n b^n c^n \mid n \geq 1\}$ zu
+Grammatik für die Sprache $`\mathrm{COUNT}(3) = \{ a^n b^n c^n \mid n \geq 1\}`$ zu
 schreiben. Das wird Ihnen nicht gelingen (ich erkläre in der Übung,
 warum; Sie können ja schon mal drüber nachdenken).
 
