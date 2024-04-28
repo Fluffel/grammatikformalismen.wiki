@@ -8,6 +8,8 @@ Bitte beachten Sie die [allgemeinen Hinweise zu Grammatikentwicklungs-Aufgaben](
 
 
 Installieren Sie den [OpenCCG-Parser](https://github.com/OpenCCG/openccg). 
+Eine detaillierte Anleitung finden Sie am Ende dieser Wiki-Seite.
+
 Parsen Sie
 mit der mitgelieferten englischen Grammatik (im Verzeichnis
 [$OPENCCG_HOME/ccg-format-grammars/tiny](https://github.com/OpenCCG/openccg/tree/master/ccg-format-grammars/tiny)) die Sätze "the teachers
@@ -87,3 +89,43 @@ ist. Tipp: Denken Sie daran, dass kontextfreie Sprachen unter Schnitt mit
 regulären Sprachen abgeschlossen sind; wenn also eine Sprache $L_2$
 regulär ist und $L_1 \cap L_2$ nicht kontextfrei, dann kann auch
 $L_1$ nicht kontextfrei sein.
+
+
+
+### Hinweise zur Installation von OpenCCG
+
+Ich finde die Erklärung auf der OpenCCG-Github-Seite zur Installation von OpenCCG nicht besonders lesbar. Daher die wichtigsten Punkte hier auf deutsch zusammengefasst.
+
+Ich unterstelle, dass Sie unter Linux oder MacOS arbeiten. Für Windows
+müssen Sie mit der Kommandozeile vertraut sein oder gleich [Cygwin](https://www.cygwin.com) oder [WSL](https://learn.microsoft.com/de-de/windows/wsl/install) installieren.
+
+0. Auf Ihrem System müssen Java und Python installiert sein.
+
+1. Die aktuelle Version von OpenCCG aus dem [Sourceforge-Repository](http://sourceforge.net/projects/openccg/files/) herunterladen, auspacken und nach Bedarf irgendwohin verschieben.   
+
+2. [PLY](https://www.dabeaz.com/ply/) herunterladen und auspacken ([hier](http://www.dabeaz.com/ply/ply-3.4.tar.gz) der direkte Download-Link).
+
+3. `ply-3.4/ply/*.py` ins `bin`-Verzeichnis der OpenCCG-Distribution kopieren.
+
+4. Environment-Variablen setzen:
+   - OPENCCG_HOME auf das Verzeichnis der OpenCCG-Distribution (`.../openccg`)
+   - JAVA_HOME auf das Verzeichnis Ihrer Java-Distribution setzen
+   - ggf. `$OPENCCG_HOME/bin` zu PATH hinzufügen
+
+5. Jetzt müssten Sie `ccg2xml.py` sowie `tccg` ausführen können; siehe das
+   OpenCCG-Wiki unter 3
+   für mehr Informationen.
+   
+Auf meinem Computer (einem Mac) tun es die folgenden Befehle (`$` ist die Eingabeaufforderung):
+
+```
+$ tar xvf ~/Downloads/openccg-0.9.5.tar
+$ tar xzvf ~/Downloads/ply-3.4.tar.gz
+$ cp ply-3.4/ply/*.py openccg/bin/
+$ export OPENCCG_HOME=/Users/koller/Documents/workspace/OpenCCG/openccg/
+$ export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-15.jdk/Contents/Home
+$ export PATH=$OPENCCG_HOME/bin:$PATH
+```
+
+
+
