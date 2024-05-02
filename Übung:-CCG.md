@@ -108,22 +108,52 @@ Ich finde die Erklärung auf der OpenCCG-Github-Seite zur Installation von OpenC
 Ich unterstelle, dass Sie unter Linux oder MacOS arbeiten. Für Windows
 müssen Sie mit der Kommandozeile vertraut sein oder gleich [Cygwin](https://www.cygwin.com) oder [WSL](https://learn.microsoft.com/de-de/windows/wsl/install) installieren.
 
-0. Auf Ihrem System müssen Java und **Python 2** installiert sein. Sie verwenden wahrscheinlich Python 3; damit wird das ccg2xml-Tool in OpenCCG nicht funktionieren. Sie können ein [Anaconda-Environment](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) für Python 2.7 mit dem Befehl `conda create -n py27 python=2.7` installieren. Wenn Sie einen Mac mit Apple Silicon (z.B. M1-Chip) verwenden, müssen Sie eine Rosetta-Shell öffnen und den Befehl `CONDA_SUBDIR=osx-64 conda create -n py27 python=2.7` verwenden, da Python 2.7 auf Apple Silicon nicht unterstützt wird.
+#### Programmiersprachen installieren
 
-1. Die aktuelle Version von OpenCCG aus dem [Sourceforge-Repository](http://sourceforge.net/projects/openccg/files/) herunterladen, auspacken und nach Bedarf irgendwohin verschieben.   
+Auf Ihrem System müssen [Java](https://www.java.com/de/) und **Python 2** installiert sein. Sie verwenden wahrscheinlich Python 3; damit wird das ccg2xml-Tool in OpenCCG nicht funktionieren. 
 
-2. [PLY](https://www.dabeaz.com/ply/) herunterladen und auspacken ([hier](http://www.dabeaz.com/ply/ply-3.4.tar.gz) der direkte Download-Link).
+Sie können ein [Anaconda-Environment](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) für Python 2.7 mit dem Befehl 
 
-3. `ply-3.4/ply/*.py` ins `bin`-Verzeichnis der OpenCCG-Distribution kopieren.
+```
+conda create -n py27 python=2.7
+```
+installieren. Wenn Sie einen Mac mit Apple Silicon (z.B. M1-Chip) verwenden, müssen Sie eine [Rosetta-Shell](https://apple.stackexchange.com/questions/428768/on-apple-m1-with-rosetta-how-to-open-entire-terminal-iterm-in-x86-64-architec) öffnen und den Befehl 
 
-4. Environment-Variablen setzen:
+```
+CONDA_SUBDIR=osx-64 conda create -n py27 python=2.7
+```
+
+verwenden, da Python 2.7 auf Apple Silicon nicht unterstützt wird.
+
+Sie können dann Ihr Python-2-Environment wie folgt aktivieren (und testen, dass es richtig installiert ist:
+
+```
+$ conda activate py27
+
+(py27) $ python --version
+Python 2.7.18 :: Anaconda, Inc.
+```
+
+#### OpenCCG herunterladen
+
+Laden Sie die aktuelle Version von OpenCCG aus dem [Sourceforge-Repository](http://sourceforge.net/projects/openccg/files/) herunter, packen Sie sie aus und verschieben Sie das ausgepackte Verzeichnis nach Bedarf irgendwohin.
+
+#### Environment-Variablen setzen
    - OPENCCG_HOME auf das Verzeichnis der OpenCCG-Distribution (`.../openccg`)
    - JAVA_HOME auf das Verzeichnis Ihrer Java-Distribution setzen
    - ggf. `$OPENCCG_HOME/bin` zu PATH hinzufügen
 
-5. Jetzt müssten Sie `ccg2xml.py` sowie `tccg` ausführen können; siehe das
-   OpenCCG-Wiki unter 3
+#### ccg2xml
+
+OpenCCG verwendet ein Tool namens ccg2xml, um CCG-Grammatiken im moderneren DotCCG-Format in sein natives XML-Format zu übersetzen. Es ist etwas frickelig, ccg2xml zum Laufen zu kriegen. Laden Sie dazu zunächst [PLY](https://www.dabeaz.com/ply/) herunter und packen Sie es aus ([hier](http://www.dabeaz.com/ply/ply-3.4.tar.gz) der direkte Download-Link). Kopieren Sie dann `ply-3.4/ply/*.py` ins `bin`-Verzeichnis der OpenCCG-Distribution. Laden Sie außerdem [ccg2xml.py](https://github.com/coli-saar/grammatikformalismen/blob/main/ccg2xml.py) aus dem Grammatikformalismen-Github herunter (Button "Download raw file" rechts oben) und kopieren Sie die Datei ebenfalls ins bin-Verzeichnis.
+
+
+#### Testen
+
+Jetzt müssten Sie in Ihrer Shell `ccg2xml` sowie `tccg` ausführen können; siehe das
+   OpenCCG-Wiki unter ["The big payoff"](https://github.com/coli-saar/grammatikformalismen/wiki/VisCCG-Tutorial#the-big-payoff--testing-the-grammar)
    für mehr Informationen.
+
    
 Auf meinem Computer (einem Mac) tun es die folgenden Befehle (`$` ist die Eingabeaufforderung):
 
