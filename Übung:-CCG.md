@@ -1,14 +1,22 @@
 
-### Wichtiger Hinweis
+### Vorbemerkungen
 
 Bitte beachten Sie die [allgemeinen Hinweise zu Grammatikentwicklungs-Aufgaben](https://github.com/coli-saar/grammatikformalismen/wiki/Grammatikentwicklungs%E2%80%90Aufgaben).
+
+Wir verwenden für diese Übung den OpenCCG-Parser. Die Verwendung des Parsers wird auf Webseiten erklärt, die ich in dieses Wiki kopiert habe: [grundlegendes Tutorial](https://github.com/coli-saar/grammatikformalismen/wiki/VisCCG-Tutorial); [einige weiterführende Tips](https://github.com/coli-saar/grammatikformalismen/wiki/VisCCG-and-OpenCCG); [writing a grammar from scratch](https://github.com/coli-saar/grammatikformalismen/wiki/OpenCCG-Writing-a-grammar-from-scratch). Ignorieren Sie bitte alles, was die Tutorials zu den Themen VisCCG, Semantik und Expansions sagen; für diese Übung benötigen wir sie nicht. Der relevante Teil des grundlegenden Tutorials beginnt im Abschnitt ["The big payoff: testing the grammar"](https://github.com/coli-saar/grammatikformalismen/wiki/VisCCG-Tutorial#the-big-payoff--testing-the-grammar).
+
+Featurestrukturen werden in den OpenCCG-Tutorials nicht gut erklärt und sind in OpenCCG etwas eigenartig implementiert. Die [beste Erklärung](https://docs.google.com/document/d/1lPuK_Urt_aySHi91HpwS1Ks2ULEHlN_XIgLj9qfkqlE/edit), die ich kenne, stammt von
+früheren Tutor:innen dieser Vorlesung.
+
+
+
 
 
 ### Installation von OpenCCG
 
 
 Installieren Sie den [OpenCCG-Parser](https://github.com/OpenCCG/openccg). 
-Eine detaillierte Anleitung finden Sie [am Ende dieser Wiki-Seite](#hinweise-zur-installation-von-openccg).
+Eine detaillierte Installationsanleitung finden Sie [am Ende dieser Wiki-Seite](#hinweise-zur-installation-von-openccg).
 
 Parsen Sie
 mit der mitgelieferten englischen Grammatik (im Verzeichnis
@@ -61,9 +69,6 @@ kombinatorischen Regeln erlauben. Insbesondere sollten Sie dafür
 sorgen, dass die Substitutions-Regel (>S) nicht verwendet
 wird. (Sie hat außer dem Namen nichts mit Substitution in TAG zu tun.)
 
-Ihre Grammatiken werden Featurestrukturen verwenden, um die
-Kongruenz von Kasus und Genus sicherzustellen. Featurestrukturen sind in OpenCCG etwas eigenartig implementiert. Die [beste Erklärung](https://docs.google.com/document/d/1lPuK_Urt_aySHi91HpwS1Ks2ULEHlN_XIgLj9qfkqlE/edit), die ich kenne, stammt von
-früheren Tutor:innen dieser Vorlesung.
 
 Beachten Sie für die zweite Teilaufgabe (Subjektrelativsätze): OpenCCG verlangt, dass verschiedene
 `word`-Deklarationen verschiedene Wort-Grundformen
@@ -103,7 +108,7 @@ Ich finde die Erklärung auf der OpenCCG-Github-Seite zur Installation von OpenC
 Ich unterstelle, dass Sie unter Linux oder MacOS arbeiten. Für Windows
 müssen Sie mit der Kommandozeile vertraut sein oder gleich [Cygwin](https://www.cygwin.com) oder [WSL](https://learn.microsoft.com/de-de/windows/wsl/install) installieren.
 
-0. Auf Ihrem System müssen Java und Python installiert sein.
+0. Auf Ihrem System müssen Java und **Python 2** installiert sein. Sie verwenden wahrscheinlich Python 3; damit wird das ccg2xml-Tool in OpenCCG nicht funktionieren. Sie können ein [Anaconda-Environment](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) für Python 2.7 mit dem Befehl `conda create -n py27 python=2.7` installieren. Wenn Sie einen Mac mit Apple Silicon (z.B. M1-Chip) verwenden, müssen Sie eine Rosetta-Shell öffnen und den Befehl `CONDA_SUBDIR=osx-64 conda create -n py27 python=2.7` verwenden, da Python 2.7 auf Apple Silicon nicht unterstützt wird.
 
 1. Die aktuelle Version von OpenCCG aus dem [Sourceforge-Repository](http://sourceforge.net/projects/openccg/files/) herunterladen, auspacken und nach Bedarf irgendwohin verschieben.   
 
