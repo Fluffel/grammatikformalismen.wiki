@@ -1,3 +1,7 @@
+*Note: This Wiki page was rescued from http://www.utcompling.com/wiki/openccg/visccg-tutorial, which was lost to spam.*
+
+
+
 ## Implementing grammars using VisCCG and OpenCCG
 
 At present this page is simply a collection of things which may be useful when writing grammars in OpenCCG. Soon these scattered bits of information will be organized into something more coherent.

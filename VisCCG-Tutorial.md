@@ -1,3 +1,5 @@
+*Note: This Wiki page was rescued from http://www.utcompling.com/wiki/openccg/visccg-and-openccg, which was lost to spam.*
+
 
 This is a first tutorial which walks you, step by step, through the process of writing a very small English grammar for OpenCCG using VisCCG. The grammar we're going to write is the 'tinytiny' English grammar, originally written by Ben Wing. As Ben says, this is a truly minimal grammar for CCG. If you haven't gone through the WebCCG tutorial, it might be helpful to do that first, to get a feel for grammar writing. BUT be aware that the format used for specifying grammars in WebCCG is not the same as DotCCG.
 

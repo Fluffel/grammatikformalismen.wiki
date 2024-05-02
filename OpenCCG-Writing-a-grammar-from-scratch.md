@@ -1,3 +1,5 @@
+*Note: This Wiki page was rescued from https://www.utcompling.com/wiki/openccg/writing-a-grammar-from-scratch, which was lost to spam.*
+
 
 This page addresses the process of writing a new grammar with OpenCCG and VisCCG, from the ground up. There are a number of tutorials to familiarize yourself with the system before starting a new grammar on this Wiki. 
 
