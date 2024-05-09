@@ -112,20 +112,19 @@ müssen Sie mit der Kommandozeile vertraut sein oder gleich [Cygwin](https://www
 
 Auf Ihrem System müssen [Java](https://www.java.com/de/) und **Python 2** installiert sein. Sie verwenden wahrscheinlich Python 3; damit wird das ccg2xml-Tool in OpenCCG nicht funktionieren. 
 
-Sie können ein [Anaconda-Environment](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) für Python 2.7 mit dem Befehl 
+Sie können ein [Anaconda-Environment](https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) für Python 2.7 mit dem folgenden Befehl installieren:
 
 ```
 conda create -n py27 python=2.7
 ```
-installieren. Wenn Sie einen Mac mit Apple Silicon (z.B. M1-Chip) verwenden, müssen Sie eine [Rosetta-Shell](https://apple.stackexchange.com/questions/428768/on-apple-m1-with-rosetta-how-to-open-entire-terminal-iterm-in-x86-64-architec) öffnen und den Befehl 
+
+Wenn Sie einen Mac mit Apple Silicon (z.B. M1-Chip) verwenden, müssen Sie eine [Rosetta-Shell](https://apple.stackexchange.com/questions/428768/on-apple-m1-with-rosetta-how-to-open-entire-terminal-iterm-in-x86-64-architec) öffnen und den folgenden Befehl verwenden, da Python 2.7 eigentlich veraltet ist und auf Apple Silicon nicht mehr unterstützt wird.
 
 ```
 CONDA_SUBDIR=osx-64 conda create -n py27 python=2.7
 ```
 
-verwenden, da Python 2.7 auf Apple Silicon nicht unterstützt wird.
-
-Sie können dann Ihr Python-2-Environment wie folgt aktivieren (und testen, dass es richtig installiert ist:
+Sie können dann Ihr Python-2-Environment wie folgt aktivieren (und testen, dass es richtig installiert ist):
 
 ```
 $ conda activate py27
@@ -133,6 +132,13 @@ $ conda activate py27
 (py27) $ python --version
 Python 2.7.18 :: Anaconda, Inc.
 ```
+
+In Ihrem Python-2-Environment muss das Paket `ply` installiert sein:
+
+```
+(py27) $ pip install ply
+```
+
 
 #### OpenCCG herunterladen
 
@@ -145,7 +151,7 @@ Laden Sie die aktuelle Version von OpenCCG aus dem [Sourceforge-Repository](http
 
 #### ccg2xml
 
-OpenCCG verwendet ein Tool namens ccg2xml, um CCG-Grammatiken im moderneren DotCCG-Format in sein natives XML-Format zu übersetzen. Es ist etwas frickelig, ccg2xml zum Laufen zu kriegen. Laden Sie dazu zunächst [PLY](https://www.dabeaz.com/ply/) herunter und packen Sie es aus ([hier](http://www.dabeaz.com/ply/ply-3.4.tar.gz) der direkte Download-Link). Kopieren Sie dann `ply-3.4/ply/*.py` ins `bin`-Verzeichnis der OpenCCG-Distribution. Laden Sie außerdem [ccg2xml.py](https://github.com/coli-saar/grammatikformalismen/blob/main/ccg2xml.py) aus dem Grammatikformalismen-Github herunter (Button "Download raw file" rechts oben) und kopieren Sie die Datei ebenfalls ins bin-Verzeichnis.
+OpenCCG verwendet ein Tool namens ccg2xml, um CCG-Grammatiken im moderneren DotCCG-Format in sein natives XML-Format zu übersetzen; dieses ist im Original-Download von OpenCCG allerdings unvollständig. Am einfachsten ist es, wenn Sie sich die Datei [ccg2xml.py](https://github.com/coli-saar/grammatikformalismen/blob/main/ccg2xml.py) aus dem Grammatikformalismen-Github herunterladen (Button "Download raw file" rechts oben) und die Datei ins bin-Verzeichnis von OpenCCG kopieren.
 
 
 #### Testen
@@ -159,9 +165,7 @@ Auf meinem Computer (einem Mac) tun es die folgenden Befehle (`$` ist die Eingab
 
 ```
 $ tar xvf ~/Downloads/openccg-0.9.5.tar
-$ tar xzvf ~/Downloads/ply-3.4.tar.gz
-$ cp ply-3.4/ply/*.py openccg/bin/
-$ export OPENCCG_HOME=/Users/koller/Documents/workspace/OpenCCG/openccg/
+$ export OPENCCG_HOME=/Users/koller/Documents/workspace/OpenCCG/openccg
 $ export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-15.jdk/Contents/Home
 $ export PATH=$OPENCCG_HOME/bin:$PATH
 ```
