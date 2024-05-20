@@ -51,7 +51,7 @@ Die Feature ID 1 bedeutet in unserem Fall, dass all Features dieser Kategorie (`
 
 *Was in OpenCCG 'words' sind, sind formal Symbole, die in Konkatenation Wörter ergeben. Eine Menge an Wörtern ist dann unsere Sprache.
 ## Ausprobieren
-Hier ist es sehr hilfreich die einzelnen Beispiele einmal selbst in die Hand zu nehmen und auszuprobieren. Um Einsicht in die Vorgaenge zu bekommen, bietet es sich an die Eingaben mit folgenden Einstellungen auszufuehren:
-`:vison (FN)` (erstellt Baumgrafiken nach eingabe), `:derivs` (zeigt alle Ableitungen), `:feat` (zeigt Features mit an).\
-Die gelisteten Parameter muessen dazu in der Art wie sie hier aufgefuehrt sind vor einer Eingabe einfach einmal eingegeben werden. Mehr Einstellungen lassen sich mit `:h` anzeigen.
+Hier ist es sehr hilfreich die einzelnen Beispiele einmal selbst in die Hand zu nehmen und auszuprobieren. Um Einsicht in die Vorgänge zu bekommen, bietet es sich an die Eingaben mit folgenden Einstellungen auszuführen:
+`:vison (FN)` (erstellt Baumgrafiken nach Eingabe), `:derivs` (zeigt alle Ableitungen), `:feat` (zeigt Features mit an).\
+Die gelisteten Parameter müssen dazu in der Art wie sie hier aufgeführt einfach einmal bei der Ausführung von tccg eingegeben werden. Weitere Einstellungen lassen sich mit `:h` anzeigen.
 
