@@ -169,6 +169,9 @@ $ export OPENCCG_HOME=/Users/koller/Documents/workspace/OpenCCG/openccg
 $ export JAVA_HOME=/Library/Java/JavaVirtualMachines/zulu-15.jdk/Contents/Home
 $ export PATH=$OPENCCG_HOME/bin:$PATH
 ```
+#### Weitere Tipps zur Anwendung
+Um sich mit tccg etwas vertrauter zu machen, empfiehlt es sich sehr, das Parsen mit ein paar Einstellungen auszuführen. Generell gibt es in tccg Einstellungen, die sich durch Eingabe von `:h` zeigen lassen. Man kann sich Baumausgaben ausgeben lassen, indem man `:vison` aktiviert. Hilfreich ist es ebenso, sich Features mitanzeigen zu lassen: `:feats FN`. Letztlich, um alle Ausgaben zu bekommen, muss `:all` eingegeben werden.\
+In tccg können auch Teilableitungen angezeigt werden. Man braucht also nicht immer vollständige Eingaben geben, die zu 's' reduzieren.
 
 
 
