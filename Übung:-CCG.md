@@ -5,7 +5,7 @@ Bitte beachten Sie die [allgemeinen Hinweise zu Grammatikentwicklungs-Aufgaben](
 
 Wir verwenden für diese Übung den OpenCCG-Parser. Die Verwendung des Parsers wird auf Webseiten erklärt, die ich in dieses Wiki kopiert habe: [grundlegendes Tutorial](https://github.com/coli-saar/grammatikformalismen/wiki/VisCCG-Tutorial); [einige weiterführende Tips](https://github.com/coli-saar/grammatikformalismen/wiki/VisCCG-and-OpenCCG); [writing a grammar from scratch](https://github.com/coli-saar/grammatikformalismen/wiki/OpenCCG-Writing-a-grammar-from-scratch). Ignorieren Sie bitte alles, was die Tutorials zu den Themen VisCCG, Semantik und Expansions sagen; für diese Übung benötigen wir sie nicht. Der relevante Teil des grundlegenden Tutorials beginnt im Abschnitt ["The big payoff: testing the grammar"](https://github.com/coli-saar/grammatikformalismen/wiki/VisCCG-Tutorial#the-big-payoff--testing-the-grammar).
 
-Featurestrukturen werden in den OpenCCG-Tutorials nicht gut erklärt und sind in OpenCCG etwas eigenartig implementiert. Die [beste Erklärung](https://docs.google.com/document/d/1lPuK_Urt_aySHi91HpwS1Ks2ULEHlN_XIgLj9qfkqlE/edit), die ich kenne, stammt von
+Featurestrukturen werden in den OpenCCG-Tutorials nicht gut erklärt und sind in OpenCCG etwas eigenartig implementiert. Ein genauerer Einblick in Feature Strukturen findet sich [hier](https://github.com/Fluffel/grammatikformalismen/wiki/OpenCCG-Features). Eine [weitere Erklärung](https://docs.google.com/document/d/1lPuK_Urt_aySHi91HpwS1Ks2ULEHlN_XIgLj9qfkqlE/edit) stammt von
 früheren Tutor:innen dieser Vorlesung.
 
 
