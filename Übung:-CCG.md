@@ -8,6 +8,8 @@ Wir verwenden für diese Übung den OpenCCG-Parser. Die Verwendung des Parsers w
 Featurestrukturen werden in den OpenCCG-Tutorials nicht gut erklärt und sind in OpenCCG etwas eigenartig implementiert. Ein genauerer Einblick in Feature Strukturen findet sich [hier](https://github.com/Fluffel/grammatikformalismen/wiki/OpenCCG-Features). Eine [weitere Erklärung](https://docs.google.com/document/d/1lPuK_Urt_aySHi91HpwS1Ks2ULEHlN_XIgLj9qfkqlE/edit) stammt von
 früheren Tutor:innen dieser Vorlesung.
 
+Weitere Tips zur Benutzung von OpenCCG findet ihr [am Ende dieser Seite](#weitere-tipps-zur-anwendung).
+
 
 
 
