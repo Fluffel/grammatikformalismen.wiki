@@ -25,17 +25,6 @@ In den Systemvariablen auf Path klicken und Bearbeiten auswählen. Es sollte sic
 
          (py27) C:\Users\hanna>pip install ply 
 
-      Sollte nach dem Eingeben von ccg2xml eine Fehlermeldung angezeigt werden :woozy_face::
-
-         (py27) C:\Users\hanna>ccg2xml
-         Traceback (most recent call last):
-           File "C:\Users\hanna\openccg-0.9.5\openccg/bin/ccg2xml.py", line 40, in <module>
-             import lex, yacc
-         ImportError: No module named lex
-
-      Dokument ccg2xml.py öffnen und Zeile 40 (import lex, yacc) abändern zu:
-
-         from ply import lex, yacc
 
 5.	Ordner mit den Grammatiken öffnen:
 
@@ -115,13 +104,6 @@ In den Systemvariablen auf Path klicken und Bearbeiten auswählen. Es sollte sic
 
 13. Es ist gut, sich einen Überblick über die veschiedenen Darstellung zu verschaffen. Dazu ist der Befehl `:h`hilfreich. Mit `:vison (FN)` werden die Ableitungen graphisch dargestellt. Hier hilft es einfach ein paar Befehle auszuprobieren 😄 .
 
-
-14. Anmerkung: Um in Visccg mit Typeraising und Crossed-Composition arbeiten zu können, benötigt man folgende Regel in der Grammatik:
-
-        rule{
-            xcomp +-;
-            typeraise - $;
-        }
 
 
 
