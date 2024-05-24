@@ -147,10 +147,19 @@ In Ihrem Python-2-Environment muss das Paket `ply` installiert sein:
 Laden Sie die aktuelle Version von OpenCCG aus dem [Sourceforge-Repository](http://sourceforge.net/projects/openccg/files/) herunter, packen Sie sie aus und verschieben Sie das ausgepackte Verzeichnis nach Bedarf irgendwohin.
 
 #### Environment-Variablen setzen
-   - OPENCCG_HOME auf das Verzeichnis der OpenCCG-Distribution (`.../openccg`)
-   - JAVA_HOME auf das Verzeichnis Ihrer Java-Distribution setzen
+   - OPENCCG_HOME auf das Verzeichnis der OpenCCG-Distribution (`.../openccg`) setzen:\
+        `export OPENCCG_HOME={Pfad zum openccg Ordner}`
+   - JAVA_HOME auf das Verzeichnis Ihrer Java-Distribution setzen:\
+        `export JAVA_HOME={Pfad zum /bin Ordner der Java-Installation}`\
+Der Pfad zum /bin Ordner kann mit dem Befehl `which` gefunden werden (ignoriert also `/bin/java`, das als output mitgegeben wird):\
+        `which java`
    - ggf. `$OPENCCG_HOME/bin` zu PATH hinzufügen
 
+Um sich der Variablen zu vergewissern, kann deren Inhalt mit
+ 
+    echo ${VARIABLE_NAME}
+
+angezeigt werden (z.B. `echo $PATH`).
 #### ccg2xml
 
 OpenCCG verwendet ein Tool namens ccg2xml, um CCG-Grammatiken im moderneren DotCCG-Format in sein natives XML-Format zu übersetzen; dieses ist im Original-Download von OpenCCG allerdings unvollständig. Am einfachsten ist es, wenn Sie sich die Datei [ccg2xml.py](https://github.com/coli-saar/grammatikformalismen/blob/main/ccg2xml.py) aus dem Grammatikformalismen-Github herunterladen (Button "Download raw file" rechts oben) und die Datei ins bin-Verzeichnis von OpenCCG kopieren.
